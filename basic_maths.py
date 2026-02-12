@@ -34,3 +34,27 @@ if __name__ == "__main__":
     sol=solution()
     n=input('enter n: ')
     print('Reverse of ', n, 'is: ', sol.reverse_num(n))
+    
+    
+#Finding the GCD of 2 numbers
+n=int(input('Enter the number 1: '))
+m=int(input('Enter the number 2: '))
+for i in range(1, min(n,m)+1):
+    if n%i == 0 and m%i == 0:
+        print(i)
+
+
+# Check if a number is Armstrong Number or not
+n=int(input('Enter the number: '))
+sum = 0
+for i in str(n):
+    sum += int(i)**len(str(n))
+print('The result is: ', sum)
+print(n == sum)
+
+
+#Print all Divisors of a given Number
+n=int(input('Enter the number: '))
+for i in range(1, n+1):
+    if n%i == 0:
+        print(i)
